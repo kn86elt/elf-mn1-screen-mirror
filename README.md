@@ -1,4 +1,4 @@
-# SRD Region Mirror
+# ELF-MN1 Screen Mirror
 
 ソニーの空間再現ディスプレイ ELF-MN1 に、別のモニターやウィンドウの好きな範囲を映す Windows アプリです。
 見る人の顔の位置と距離に合わせて、映す範囲が動きます（近づくと拡大、遠ざかると縮小、頭を右に動かすと範囲も右へ）。
@@ -19,7 +19,7 @@
 
 ## ダウンロード
 
-[Releases](https://github.com/kn86elt/elf-mn1-screen-mirror/releases) から `SRD-Region-Mirror-<版>-windows-x64.zip` を取り、すべて展開して `SrdRegionMirror.exe` を開きます。
+[Releases](https://github.com/kn86elt/elf-mn1-screen-mirror/releases) から `ELF-MN1-ScreenMirror-<版>-windows-x64.zip` を取り、すべて展開して `ELF-MN1-ScreenMirror.exe` を開きます。
 署名のないアプリのため、初めて開くときに Windows の警告が出ることがあります。リリースのページにある SHA-256 で、同じファイルであることを確かめてください。
 
 試用版です。ELF-MN1 の実機では、接続、表示、色補正を確かめています。
