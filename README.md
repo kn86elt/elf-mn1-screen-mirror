@@ -34,8 +34,15 @@
 調整画面の「操作」タブで、ミラー元と範囲を選びます。範囲はドラッグで動かし、辺と角で大きさを変え、ホイールで広く・狭くします。
 ほかのアプリを使っている間も、Ctrl + Alt と組み合わせたキーで範囲を動かせます。操作の一覧は、調整画面の「ヘルプ」タブにあります。
 
+## 使っているもの
+
+- **画面とウィンドウの取り込み**: [uWindowCapture](https://github.com/hecomi/uWindowCapture)（hecomi さん、MIT License）。モニターやウィンドウの中身を取り込むのに使っています。
+- **ELF-MN1 への表示と顔の追従**: Sony の Spatial Reality Display Unity Plugin。
+
+どちらも配布する zip に入っています。
+
 ## ライセンス
 
-[MIT License](LICENSE)。配布する zip には、Sony の Spatial Reality Display Unity Plugin と [uWindowCapture](https://github.com/hecomi/uWindowCapture)（MIT）が入っています。それぞれのライセンスは zip の `THIRD-PARTY-NOTICES.txt` にあります。
+[MIT License](LICENSE)。zip に入っているもののライセンスは、zip の `THIRD-PARTY-NOTICES.txt` にあります。
 
 ELF-MN1 は Sony の製品です。製品名は、対象の機器を示すためだけに使っています。
