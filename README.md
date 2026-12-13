@@ -33,7 +33,7 @@ ELF-MN1 に映す絵の色を補正します。既定で有効で、推奨値が
 [Releases](https://github.com/kn86elt/elf-mn1-screen-mirror/releases) から `ELF-MN1-ScreenMirror-<版>-windows-x64.zip` を取り、すべて展開して `ELF-MN1-ScreenMirror.exe` を開きます。
 署名のないアプリのため、初めて開くときに Windows の警告が出ることがあります。リリースのページにある SHA-256 で、同じファイルであることを確かめてください。
 
-試用版です。ELF-MN1 の実機では、接続、表示、色補正を確かめています。
+無保証です（MIT License）。ELF-MN1 の実機では、接続、表示、色補正を確かめています。
 
 ## 必要なもの
 
